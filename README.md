@@ -4,6 +4,14 @@ A warm, local-first habit tracker with a twelve-week heatmap, streak analytics a
 
 **Live demo:** https://ayo-2010.github.io/cadence/
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Add and remove habits with a name, icon and colour
